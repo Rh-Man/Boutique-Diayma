@@ -5,11 +5,11 @@ namespace P2FixAnAppDotNetCode.Components
 {
     public class CartSummaryViewComponent : ViewComponent
     {
-        private readonly Cart _cart;
+        private readonly ICart _cart;
 
         public CartSummaryViewComponent(ICart cart)
         {
-            _cart = cart as Cart;
+            _cart = cart;
         }
 
         public IViewComponentResult Invoke()
